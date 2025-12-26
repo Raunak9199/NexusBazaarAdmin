@@ -1,0 +1,68 @@
+{
+  "project_info": {
+    "project_number": "2707627768",
+    "project_id": "nexus-bazaar",
+    "storage_bucket": "nexus-bazaar.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:2707627768:android:5c616eef27e046286b650d",
+        "android_client_info": {
+          "package_name": "com.nexusbihar.neusbazaaradmin"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "2707627768-73jan07j7qjp4uk36g1hd84he20beihk.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCCH0dvzNcdf1MjBle8Gy6doXxePXhLNJ4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "2707627768-73jan07j7qjp4uk36g1hd84he20beihk.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:2707627768:android:d17a475ccac75eeb6b650d",
+        "android_client_info": {
+          "package_name": "com.nexusbihar.nexusbazaar"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "2707627768-73jan07j7qjp4uk36g1hd84he20beihk.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCCH0dvzNcdf1MjBle8Gy6doXxePXhLNJ4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "2707627768-73jan07j7qjp4uk36g1hd84he20beihk.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

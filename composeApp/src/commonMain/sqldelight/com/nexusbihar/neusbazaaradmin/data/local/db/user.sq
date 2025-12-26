@@ -1,0 +1,30 @@
+CREATE TABLE UserEntity (
+    id TEXT NOT NULL PRIMARY KEY,
+    firstName TEXT,
+    lastName TEXT,
+    email TEXT NOT NULL,
+    phoneNumber TEXT,
+    address TEXT,
+    profileImage TEXT,
+    role TEXT,
+    createdAt INTEGER
+);
+
+selectAllUsers:
+SELECT * FROM UserEntity;
+
+insertUser:
+INSERT OR REPLACE INTO UserEntity(
+    id,
+    firstName,
+    lastName,
+    email,
+    phoneNumber,
+    address,
+    profileImage,
+    role,
+    createdAt
+) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?);
+
+deleteAllUsers:
+DELETE FROM UserEntity;

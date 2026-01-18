@@ -95,8 +95,9 @@ kotlin {
             implementation(libs.coil.compose)
             implementation(libs.coil.network.ktor)
 
-            // sql delight
+            // sql delight + ktor
             implementation(libs.kotlinx.coroutines.core)
+
             implementation(libs.ktor.client.core)
             implementation(libs.ktor.client.content.negotiation)
 //            implementation(libs.ktor.serialization.kotlinx.json)
